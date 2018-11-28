@@ -1,5 +1,3 @@
-Lizzie 0.6 change list
-
 # New feature
 
 - Support for displaying Sgf comments: press key 'T' to toggle comment graph
