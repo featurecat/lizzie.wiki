@@ -1,6 +1,6 @@
 Lizzie 0.6 change list
 
-* New feature
+# New feature
 
 - Support for displaying Sgf comments: press key 'T' to toggle comment graph
 - Support read and write the Sgf with variations and more properties (TR, SQ, CR, MA, LB, MN and AW/AB/AE of Move)
@@ -28,9 +28,9 @@ Lizzie 0.6 change list
 - Allow user turn on/off the border by option 'show-border', default is turn off.
 - New theme 'yasnaya' by @ParmuzinAlexander
 
-* New config option
+# New config option
 
-** Support config.txt
+## Support config.txt
 - show-border(false): Show border
 - only-last-move-number(0-All move number): Only show last move number
 - new-move-number-in-branch(true): New move number in the branch
@@ -43,7 +43,7 @@ Lizzie 0.6 change list
 - append-winrate-to-comment(false): To save the winrate etc. into the comment of Sgf
 - show-coordinates(false): Show the coordinates
 
-** Support config.txt & theme.txt
+## Support config.txt & theme.txt
 - black-stone-image: The black stone image path
 - white-stone-image: The white stone image path
 - board-image: The board image path
@@ -68,16 +68,16 @@ Lizzie 0.6 change list
 - comment-node-color(Blue.brighter): The color of the node with the comment
 
 
-* New key cutshort
+# New key cutshort
 
-D - Toggle show dynamic komi by @alreadydone
-M - Toggle show move number: [Not show] -> [All move number] -> [Only last move number]
-T - Toggle show comment graph
-Y - Toggle node color display: [All node color] -> [Only black] -> [Only white]
-Ctrl+0 - Switch default engine
-Ctrl+(1-9) - Switch engine
-Ctrl+W - Toggle large winrate graph
-Ctrl+T - Toggle show comment node color
-Ctrl+Left - Go to the branch top
-Ctrl+Home - Clear the board
-Ctrl+Shit+Up/Down - Go to the previous/next node with comment
+- D - Toggle show dynamic komi by @alreadydone
+- M - Toggle show move number: [Not show] -> [All move number] -> [Only last move number]
+- T - Toggle show comment graph
+- Y - Toggle node color display: [All node color] -> [Only black] -> [Only white]
+- Ctrl+0 - Switch default engine
+- Ctrl+(1-9) - Switch engine
+- Ctrl+W - Toggle large winrate graph
+- Ctrl+T - Toggle show comment node color
+- Ctrl+Left - Go to the branch top
+- Ctrl+Home - Clear the board
+- Ctrl+Shit+Up/Down - Go to the previous/next node with comment
