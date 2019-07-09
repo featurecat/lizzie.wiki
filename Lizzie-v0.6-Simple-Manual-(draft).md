@@ -66,7 +66,7 @@
 - comment-node-color(Blue.brighter): The color of the node with the comment
 
 
-# New key cutshort
+# New key shortcut
 
 - D - Toggle show dynamic komi by @alreadydone
 - M - Toggle show move number: [Not show] -> [All move number] -> [Only last move number]
