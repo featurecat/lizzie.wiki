@@ -8,9 +8,9 @@
 - Add Gtp Console Dialog (Press E to toggle and Auto Start if turn on the option 'print-comms')
 - Support the Leela Zero 0.17, Press 'L' to toggle lcb & Winrate by @yzyray
 - Support the KataGo
--- Support the KataGo non-square boards (press Ctrl+X to setup)
--- Support the KataGo greater than 25x25 board
--- Merged the more support the KataGo by @yzyray and @kaorahi
+- Support the KataGo non-square boards (press Ctrl+X to setup)
+- Support the KataGo greater than 25x25 board
+- Merged the more support the KataGo by @yzyray and @kaorahi
 - Support view some online go games (press Q and input the game url)
 - Support Change the Move by shortcut Alt+M.
 - Add the Avoid/Allow Dialog (Alt+A) for the Leela Zero next. (Will replace in the officil version)
