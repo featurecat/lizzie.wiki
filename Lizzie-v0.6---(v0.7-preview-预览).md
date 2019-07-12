@@ -1,68 +1,108 @@
 # Lizzie v0.6+ (v0.7 preview)
 
 # New feature
+# 新功能
 
 - The New UI layout that used multiple independent panes that can be dragged out.
   (Press Alt+W to Turn On Design Mode that can be dragged out the Pane and Press Alt+W again to Turn off Design Mode).
+- 新的面板界面，每个部分都可以拖成一个独立窗口
+  （按Alt+W进入设计模式，可以拖出每个面板成为一个独立窗口，关闭独立窗口则恢复成面板，再按Alt+W关闭设计模式）
 - Add Config dialog (press Ctrl+X to open)
-- Add Gtp Console Dialog (Press E to toggle and Auto Start if turn on the option 'print-comms')
-- Support the Leela Zero 0.17, Press 'L' to toggle lcb & Winrate by @yzyray
-- Support the KataGo
+- 增加配置对话框（按Ctrl+X打开）
+- Add Gtp Console Dialog (Press E to toggle and Auto Start if turn on the option 'print-comms' in the config dialog)
+- 增加GTP控制台对话框（按E切换，可通过选项'print-comms'设置为自动启动，可在配置对话框设置）
+- Support the Leela Zero 0.17 LCB, Press 'L' to toggle lcb & Winrate by @yzyray
+- 支持Leela Zero 0.17 LCB，按L切换LCB或胜率
+- Support the KataGo @yzyray and @kaorahi
+- 支持KataGo
 - Support the KataGo non-square boards (press Ctrl+X to setup)
+- 支持KataGo非正方形棋盘（可在配置对话框设置）
 - Support the KataGo greater than 25x25 board
-- Merged the more support the KataGo by @yzyray and @kaorahi
+- 支持KataGo越过25x25大棋盘
 - Support view some online go games (press Q and input the game url)
+- 支持查看一些在线棋谱（按Q打开并输入棋谱链接）
 - Support Change the Move by shortcut Alt+M.
-- Add the Avoid/Allow Dialog (Alt+A) for the Leela Zero next. (Will replace in the officil version)
+- 支持换子功能（按Alt+M）
+- Add the Avoid/Allow Dialog (Alt+A) for the Leela Zero 0.17. (Will replace in the officil version)
+- 支持Leela Zero 0.17指定或回避选点（按Alt+A）（将会被正式版替换）
 - Allow change the komi by the GameInfo (press I) and the GtpConsole (press E)
+- 允许修改贴目，可在游戏信息（按I）或GTP控制台（按E）
 - Support the remote ssh command line.
+- 支持远程ssh命令行
 - Support more board size and can change by config dialog.
-- Allow control branch move when mouse over
+- 支持任意路数棋盘，可在配置对话框中设置
+- Allow control branch move when mouse over the suggestion (Up/Down or Mouser wheel)
+- 鼠标悬停在推荐点时，允许控制分支（按上下键或鼠标滚轮）
+- Allow add the branch as variation when right click the suggestion
+- 允许添加推荐分支，使用右键点击推荐点
 - Support pre-load the engine
+- 支持预加载引擎
 - Refresh the engine info when change in the ConfigDialog
+- 当修改引擎设置时，即时加载引擎
 - Update play against AI (Press N), allow continue from current move
+- 和AI对局时，允许从当前局面开始
 - Reduce the board margin
+- 缩小了棋盘边框
 - Add Best Move & Branch Limit
+- 增加了选点个数及分支长度限制
 - Double Click the Move to Jump
+- 双击棋子可以直接跳转
 - Support persisted the window position
+- 支持记忆窗口位置
 - Show the visits per second in the title bar.
+- 在标题栏显示计算量
 - Support replay branch when press key 'R', replay interval by option 'replay-branch-interval-seconds' by @phiming
+- 支持回放分支（鼠标悬停在选点时，按R）
 - Press '[' and ']' to adjust the main board position by @phiming
+- 按[和]可移动棋盘
+- Press Alt+S to save the board as image
+- 按Alt+S可以将棋盘保存成图片
+- Press Alt+R to save the branch as gif when mouse over the suggestion move
+- 鼠标悬停在选点时，按ALt+R可以将分支保存成GIF动图
 - Change some description
+- 改变了一些描述
 - Logo icon
+- 新的LOGO
 
 # Bug fixed
+# 问题修正
 
 - Fixed sgf tt pass bug
+- 修正了SGF停一手的问题
 - Fixed sgf escape char process
+- 修正了SGF转义符处理
 - Fixed some issue for sgf parse
+- 修正了一些SGF解析问题
 - Fixed clear board issue
+- 修正了清空棋盘问题
 - Fixed command quote issue
+- 修正了命令行含空格引号问题
 
 # Language
 - ja_JP, ko, es, pl_PL, ru_RU
 
 # Config item
-- panel-ui(true): panelUI
-- hold-bestmoves-to-sgf(true): holdBestMovesToSgf
-- show-bestmoves-by-hold(true): showBestMovesByHold
-- replay-branch-interval-seconds(1.0): replayBranchIntervalSeconds
-- color-by-winrate-instead-of-visits(false): colorByWinrateInsteadOfVisits
-- board-position-proportion(4): boardPositionProportion
-- limit-best-move-num(0): limitBestMoveNum
-- limit-branch-length(0): limitBranchLength
-- min-playout-ratio-for-stats(0.0): minPlayoutRatioForStats
-- show-lcb-winrate(false): showLcbWinrate
-- show-katago-scoremean(true): showKataGoScoreMean
-- show-katago-boardscoremean(false): showKataGoBoardScoreMean
-- katago-scoremean-alwaysblack(false): kataGoScoreMeanAlwaysBlack
-- katago-notshow-winrate(false): kataGoNotShowWinrate
-- show-katago-estimate(false): showKataGoEstimate
-- show-katago-estimate-bysize(false): showKataGoEstimateBySize
-- show-katago-estimate-onsubbord(true): showKataGoEstimateOnSubbord
-- show-katago-estimate-onmainboard(true): showKataGoEstimateOnMainbord
-- TODO: scoreMeanLineColor
-- gtp-console-style: gtpConsoleStyle
+- panel-ui(true): Panel UI
+- hold-bestmoves-to-sgf(true): Hold Best Moves To Sgf
+- show-bestmoves-by-hold(true): Show Best Moves By Hold
+- replay-branch-interval-seconds(1.0): Replay Branch Interval Seconds
+- color-by-winrate-instead-of-visits(false): Color By Winrate Instead Of Visits
+- board-position-proportion(4): Board Position Proportion
+- limit-best-move-num(0): Limit Best Move Num
+- limit-branch-length(0): Limit Branch Length
+- min-playout-ratio-for-stats(0.0): Min Playout Ratio For Stats
+- show-lcb-winrate(false): Show Lcb or Winrate
+- show-katago-scoremean(true): Show KataGo Score Mean
+- show-katago-boardscoremean(false): Show KataGo Board Score Mean
+- katago-scoremean-alwaysblack(false): KataGo ScoreMean Always Black
+- katago-notshow-winrate(false): KataGo NotShow Winrate
+- show-katago-estimate(false): Show KataGo Estimate
+- show-katago-estimate-bysize(false): Show KataGo Estimate By Size
+- show-katago-estimate-onsubbord(true): Show KataGo Estimate On Subbord
+- show-katago-estimate-onmainboard(true): Show KataGo Estimate On Mainbord
+- scoremean-line-color(MAGENTA): ScoreMean Line Color
+- gtp-console-style: GTP Console Style
+- stone-indicator-type(1): Stone Indicator Type
 
 # New key shortcut
 - Ctrl+X: open the config dialog
@@ -137,12 +177,8 @@ Replay branch
 - Support only display last move number: press key 'M' to toggle
 - Support use mouse click to navigate in variation graph
 - Support blunder bar in the winrate graph: press key Ctrl+W to toggle large winrate graph
-- Support new key shortcut: Ctrl+Left(To branch top), Ctrl+Shit+Up/Down(To previous/next comment node), Ctrl+Home(To 
-
-clear board)
-- Support use different color to indicate move node in variation graph: press key 'Y' to toggle black/white color; press 
-
-key Ctrl+T to toggle comment node
+- Support new key shortcut: Ctrl+Left(To branch top), Ctrl+Shit+Up/Down(To previous/next comment node), Ctrl+Home(To clear board)
+- Support use different color to indicate move node in variation graph: press key 'Y' to toggle black/white color; press key Ctrl+T to toggle comment node
 - Support detect the sgf/gib file encoding
 - Support new move number in the branch, toggle by option 'new-move-number-in-branch'
 - Enhance the variation graph display
