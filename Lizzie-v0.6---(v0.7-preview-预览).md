@@ -63,6 +63,8 @@
 - 改变了一些描述
 - Logo icon
 - 新的LOGO
+- Support using the Zen to estimate scores (Press . or Alt+. for KataGo) by @yzyray
+- 支持使用Zen点目，按句号，如果是KataGo，按Alt+句号
 
 # Bug fixed
 # 问题修正
@@ -177,8 +179,12 @@ Replay branch
 - Support only display last move number: press key 'M' to toggle
 - Support use mouse click to navigate in variation graph
 - Support blunder bar in the winrate graph: press key Ctrl+W to toggle large winrate graph
-- Support new key shortcut: Ctrl+Left(To branch top), Ctrl+Shit+Up/Down(To previous/next comment node), Ctrl+Home(To clear board)
-- Support use different color to indicate move node in variation graph: press key 'Y' to toggle black/white color; press key Ctrl+T to toggle comment node
+- Support new key shortcut: Ctrl+Left(To branch top), Ctrl+Shit+Up/Down(To previous/next comment node), Ctrl+Home(To 
+
+clear board)
+- Support use different color to indicate move node in variation graph: press key 'Y' to toggle black/white color; press 
+
+key Ctrl+T to toggle comment node
 - Support detect the sgf/gib file encoding
 - Support new move number in the branch, toggle by option 'new-move-number-in-branch'
 - Enhance the variation graph display
