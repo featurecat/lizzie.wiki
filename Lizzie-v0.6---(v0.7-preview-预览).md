@@ -65,6 +65,8 @@
 - 新的LOGO
 - Support using the Zen to estimate scores (Press . or Alt+. for KataGo) by @yzyray
 - 支持使用Zen点目，按句号，如果是KataGo，按Alt+句号
+- Allow control the suggestion move information for #548, can config it in the tab UI of the config dialog.
+- 允许控制选点显示信息，可在配置对话框中设置
 
 # Bug fixed
 # 问题修正
