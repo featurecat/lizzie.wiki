@@ -11,6 +11,12 @@
 - 增加配置对话框（按Ctrl+X打开）
 - Add Gtp Console Dialog (Press E to toggle and Auto Start if turn on the option 'print-comms' in the config dialog)
 - 增加GTP控制台对话框（按E切换，可通过选项'print-comms'设置为自动启动，可在配置对话框设置）
+- Add Menu Bar
+- 增加菜单栏
+- Add Tool Bar(Draggable)
+- 增加工具栏（可拖动）
+- Add Popup Menu
+- 增加右键弹出菜单
 - Support the Leela Zero 0.17 LCB, Press 'L' to toggle lcb & Winrate by @yzyray
 - 支持Leela Zero 0.17 LCB，按L切换LCB或胜率
 - Support the KataGo @yzyray and @kaorahi
