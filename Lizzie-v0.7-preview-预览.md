@@ -1,4 +1,4 @@
-# Lizzie v0.6+ (v0.7 preview)
+# Lizzie v0.7 preview/预览
 
 # New feature
 # 新功能
